@@ -1,0 +1,71 @@
+import React from "react";
+import playStore from "../assets/playstore.svg";
+import appStore from "../assets/fi_5977575.png";
+import { Link } from "react-router";
+import hero from "../assets/hero.png";
+const Banner = () => {
+  return (
+    <>
+      <div className="my-5 space-y-7">
+        <div className="md:px-20 space-y-3">
+          <h2 className="font-bold text-4xl text-center">
+            We Build{" "} <br />
+            <span className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-transparent bg-clip-text">
+              Productive
+            </span>{" "}
+            App
+          </h2>
+
+          <p className="opacity-80 text-center">
+            At HERO.IO , we craft innovative apps designed to make everyday life
+            simpler, smarter, and more exciting.Our goal is to turn your ideas
+            into digital experiences that truly make an impact.
+          </p>
+          <div className="text-center">
+            <a
+              href="https://play.google.com/store"
+              className="btn btn-outline border-gray-400 mr-2"
+            >
+              <img src={playStore} alt="playstore" />
+              Google Play
+            </a>
+            <a
+              href="https://apps.apple.com"
+              className="btn btn-outline  border-gray-400"
+            >
+              <img src={appStore} alt="appStore" />
+              App Store
+            </a>
+          </div>
+        </div>
+        <div>
+          <img className="mx-auto" src={hero} alt="" />
+          <div className=" relative w-full left-0 rounded-md  mx-auto py-10  text-white space-y-3 bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">
+            <h2 className="text-3xl font-semibold text-center ">
+              Trusted by Millions, Built for You
+            </h2>
+            <div className="flex justify-evenly flex-col md:flex-row gap-10 md:gap-0 ">
+              <div className="text-center">
+                <p className="opacity-80">Tottal Downloads</p>
+                <h2 className="text-4xl font-semibold">29.6 M</h2>
+                <p className="opacity-80">21% more than last month</p>
+              </div>
+              <div className="text-center">
+                <p className="opacity-80">Total Reviews</p>
+                <h2 className="text-4xl font-semibold">906K</h2>
+                <p className="opacity-80">46% more than last month</p>
+              </div>
+              <div className="text-center">
+                <p className="opacity-80">Active Apps</p>
+                <h2 className="text-4xl font-semibold">132+</h2>
+                <p className="opacity-80">31 more will Launch</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+};
+
+export default Banner;
