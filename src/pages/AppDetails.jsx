@@ -16,6 +16,7 @@ import {
 } from "recharts";
 import { getData, setData } from "../LocalStorage/localStorage";
 import { toast } from "react-toastify";
+import AppNotFound from "../NotFound/AppNotFound";
 
 const AppDetails = () => {
   const { id } = useParams();
@@ -45,18 +46,7 @@ const AppDetails = () => {
 
 
   if (!details) {
-    return (
-      <div className="text-center my-10">
-        <CircleAlert className="mx-auto" size={100} color="#d91c1c" />
-        <h2 className="font-bold text-3xl ">App is not found</h2>
-        <Link
-          to="/home"
-          className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white font-semibold mt-2"
-        >
-          Go Back
-        </Link>
-      </div>
-    );
+    return <AppNotFound></AppNotFound>
   }
 
   const {
@@ -80,7 +70,7 @@ const AppDetails = () => {
   return (
     <>
       <div className="card flex-col lg:flex-row card-side my-5 bg-base-100 shadow-sm border-b border-gray-300 rounded-b-none">
-        <figure className="lg:h-96 h-40">
+        <figure className="lg:h-96 h-40 p-4">
           <img className="h-full object-contain" src={image} alt={title} />
         </figure>
 
@@ -129,7 +119,7 @@ const AppDetails = () => {
       </div>
 
       <div className="my-10 w-full">
-        <h2 className="font-bold text-2xl">Rating</h2>
+        <h2 className="font-bold text-2xl mb-3">Rating</h2>
 
         <div className="h-[400px]">
           <ResponsiveContainer width="100%" height="100%">
