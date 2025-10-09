@@ -18,8 +18,8 @@ const Home = () => {
     <>
       <Banner></Banner>
       <div className="text-center ">
-        <h2 className="text-3xl font-bold">Tranding App</h2>
-        <p className="opacity-80">
+        <h2 className="lg:text-3xl text-[18px] font-bold">Tranding App</h2>
+        <p className="opacity-80 text-[14px] md:text[16px]">
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>

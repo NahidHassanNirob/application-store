@@ -37,14 +37,14 @@ const Installation = () => {
   return (
     <>
       <div className="text-center my-5 space-y-2">
-        <h2 className="font-bold text-3xl">Your Installed Apps</h2>
-        <p className="opacity-80">
+        <h2 className="font-bold lg:text-3xl text-xl">Your Installed Apps</h2>
+        <p className="opacity-80 text-[14px] md:text[16px]">
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
 
       <div className="md:flex text-center space-y-2 md:space-y-0 items-center justify-between">
-        <h2 className="text-xl font-semibold">
+        <h2 className="lg:text-xl text-[16px] font-semibold">
           ({install.length}) Products Found
         </h2>
         <label className=" dropdown dropdown-end">

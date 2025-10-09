@@ -1,6 +1,8 @@
 import { ArrowDownToLine, Star } from 'lucide-react';
 import React from 'react';
 import { useNavigate } from 'react-router';
+import downloadIcon from '../assets/icon-downloads.png'
+import ratingIcon from '../assets/icon-ratings.png'
 
 const AllData = ({data}) => {
     const navigate=useNavigate()
@@ -29,8 +31,8 @@ const AllData = ({data}) => {
           <h2 className="font-semibold" >{title} -</h2>
         </div>
          <div className="card-actions justify-between px-6 py-4  ">
-            <button className="btn btn-active "> <ArrowDownToLine />{downloads} M</button>
-            <button className="btn btn-active"><Star />{ratingAvg}</button>
+            <button className="btn btn-active "> <img className="h-5" src={downloadIcon} alt="" />{downloads} M</button>
+            <button className="btn btn-active"><img className="h-5" src={ratingIcon} alt="" />{ratingAvg}</button>
           </div>
       </div>
     );

@@ -8,7 +8,7 @@ const Banner = () => {
     <>
       <div className="my-5 space-y-7">
         <div className="md:px-20 space-y-3">
-          <h2 className="font-bold text-4xl text-center">
+          <h2 className="font-bold lg:text-4xl text-xl text-center">
             We Build{" "} <br />
             <span className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-transparent bg-clip-text">
               Productive
@@ -16,7 +16,7 @@ const Banner = () => {
             App
           </h2>
 
-          <p className="opacity-80 text-center">
+          <p className="opacity-80 text-center text-[14px] md:text[16px]">
             At HERO.IO , we craft innovative apps designed to make everyday life
             simpler, smarter, and more exciting.Our goal is to turn your ideas
             into digital experiences that truly make an impact.

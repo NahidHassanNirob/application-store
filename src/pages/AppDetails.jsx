@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link, useParams } from "react-router";
 import useAppData from "../hooks/useAppData";
 import { CircleAlert } from "lucide-react";
-import downloade from "../assets/Vector (2).png";
+import downloade from "../assets/icon-downloads.png";
 import ratingImg from "../assets/fi_17817684.png";
 import review from "../assets/fi_1828884.png";
 import {
