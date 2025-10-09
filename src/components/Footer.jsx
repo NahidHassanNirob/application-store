@@ -51,7 +51,7 @@ const Footer = () => {
       </nav>
       <aside>
         <p>
-          Copyright © {new Date().getFullYear()} - All right reserved by 
+          Copyright © {new Date().getFullYear()} - All right reserved || <span className="font-semibold">Nahid Hassan Nirob</span>
         </p>
       </aside>
     </footer>
