@@ -17,19 +17,19 @@ const Home = () => {
   return (
     <>
       <Banner></Banner>
-      <div className="text-center ">
+      <div className="text-center w-11/12 mx-auto ">
         <h2 className="lg:text-3xl text-[18px] font-bold">Tranding App</h2>
         <p className="opacity-80 text-[14px] md:text[16px]">
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
 
-      <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-3 my-5">
+      <div className="grid w-11/12 mx-auto lg:grid-cols-4 md:grid-cols-2 gap-3 my-5">
         {sliceData.map((data) => (
           <HomeData key={data.id} data={data}></HomeData>
         ))}
       </div>
-      <div className="text-center mb-5">
+      <div className="text-center w-11/12 mx-auto mb-5">
         <Link
           to="/apps"
           className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white font-semibold"

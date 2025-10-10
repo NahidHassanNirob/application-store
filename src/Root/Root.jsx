@@ -8,7 +8,7 @@ const Root = () => {
         <>
         <div className='flex flex-col min-h-screen'>
             <Navbar></Navbar>
-            <main className='w-11/12 mx-auto flex-1'>
+            <main className='w-full flex-1'>
                 <Outlet>
 
                 </Outlet>

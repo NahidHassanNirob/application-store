@@ -42,14 +42,14 @@ const Installation = () => {
 
   return (
     <>
-      <div className="text-center my-5 space-y-2">
+      <div className="text-center my-5 space-y-2 w-11/12 mx-auto">
         <h2 className="font-bold lg:text-3xl text-xl">Your Installed Apps</h2>
         <p className="opacity-80 text-[14px] md:text[16px]">
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
 
-      <div className="md:flex text-center space-y-2 md:space-y-0 items-center justify-between">
+      <div className="w-11/12 mx-auto md:flex text-center space-y-2 md:space-y-0 items-center justify-between">
         <h2 className="lg:text-xl text-[16px] font-semibold">
           ({install.length}) Products Found
         </h2>
@@ -71,7 +71,7 @@ const Installation = () => {
         </label>
       </div>
 
-      <div className="my-5">
+      <div className="my-5 w-11/12 mx-auto">
         {
         install.map(data=><ShowInstall key={data.id} data={data} onUninstall={handelUninstall}></ShowInstall>)
       }

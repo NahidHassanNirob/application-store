@@ -35,14 +35,14 @@ const Apps = () => {
 
   return (
     <>
-      <div className="text-center my-5 space-y-2">
+      <div className="text-center my-5 space-y-2 w-11/12 mx-auto">
         <h2 className="font-bold lg:text-3xl">Our All Applications</h2>
         <p className="opacity-80 text-[14px] md:text[16px]">
           Explore All Apps on the Market developed by us. We code for Millions
         </p>
       </div>
 
-      <div className="md:flex text-center space-y-2 md:space-y-0 items-center justify-between">
+      <div className="md:flex w-11/12 mx-auto text-center space-y-2 md:space-y-0 items-center justify-between">
         <h2 className="lg:text-xl font-semibold">
           ({searching.length}) Products Found
         </h2>
@@ -73,7 +73,7 @@ const Apps = () => {
         </label>
       </div>
 
-      <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-3 my-5">
+      <div className="w-11/12 mx-auto grid lg:grid-cols-4 md:grid-cols-2 gap-3 my-5">
         {searchingLoader ? (
           <div className="col-span-full flex justify-center items-center">
             <span className="loading loading-bars loading-xl"></span>

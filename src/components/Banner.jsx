@@ -6,7 +6,7 @@ import hero from "../assets/hero.png";
 const Banner = () => {
   return (
     <>
-      <div className="my-5 space-y-7">
+      <div className="my-5 space-y-7 w-11/12 mx-auto">
         <div className="md:px-20 space-y-3">
           <h2 className="font-bold lg:text-4xl text-xl text-center">
             We Build{" "} <br />
@@ -40,7 +40,11 @@ const Banner = () => {
         </div>
         <div>
           <img className="mx-auto" src={hero} alt="" />
-          <div className="px-5  w-full left-0 B right-0 rounded-md  mx-auto py-10  text-white space-y-3 bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">
+          
+        </div>
+        
+      </div>
+      <div className="px-5 relative -top-5 w-full left-0 B right-0   mx-auto py-10  text-white space-y-3 bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">
             <h2 className="lg:text-3xl md:text-xl text-[18px] font-semibold text-center ">
               Trusted by Millions, Built for You
             </h2>
@@ -64,8 +68,7 @@ const Banner = () => {
           
            </div>
           </div>
-        </div>
-      </div>
+      
     </>
   );
 };

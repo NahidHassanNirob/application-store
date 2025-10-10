@@ -69,7 +69,7 @@ const AppDetails = () => {
 
   return (
     <>
-      <div className="card flex-col lg:flex-row card-side my-5 bg-base-100 shadow-sm border-b border-gray-300 rounded-b-none">
+      <div className="w-11/12 mx-auto card flex-col lg:flex-row card-side my-5 bg-base-100 shadow-sm border-b border-gray-300 rounded-b-none">
         <figure className="lg:h-96 h-40 p-4">
           <img className="h-full object-contain" src={image} alt={title} />
         </figure>
@@ -118,7 +118,7 @@ const AppDetails = () => {
         </div>
       </div>
 
-      <div className="my-10 w-full">
+      <div className="my-10 w-11/12 mx-auto">
         <h2 className="font-bold text-2xl mb-3">Rating</h2>
 
         <div className="h-[400px]">
@@ -132,21 +132,9 @@ const AppDetails = () => {
             </BarChart>
           </ResponsiveContainer>
         </div>
-
-        {/* <div className="h-[300px] w-full md:hidden">
-          <ResponsiveContainer width="100%" height="100%">
-            <BarChart data={ratings}>
-              <XAxis dataKey="name" stroke="#8884d8" />
-              <YAxis />
-              <Tooltip />
-              <CartesianGrid stroke="#ccc" strokeDasharray="5 5" />
-              <Bar dataKey="count" fill="#FF8811" barSize={30} />
-            </BarChart>
-          </ResponsiveContainer>
-        </div> */}
       </div>
 
-      <div className="my-5">
+      <div className="my-5 w-11/12 mx-auto">
         <h2 className="font-bold text-2xl mb-3">Description:</h2>
         <p className="opacity-80 text-justify tracking-wide leading-8">
           {description}
