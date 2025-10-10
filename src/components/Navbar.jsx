@@ -9,7 +9,7 @@ const Navbar = () => {
       <div className="navbar  shadow-sm">
         <div className="navbar-start">
           <div className="dropdown">
-            <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+            <div tabIndex={0} role="button" className="btn btn-ghost md:hidden">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 className="h-5 w-5"
@@ -44,7 +44,7 @@ const Navbar = () => {
           <NavLink to="/" className=" flex items-center gap-2 btn-ghost sm:text-2xl text-[14px]"><img className="sm:h-10 h-5" src={logo} alt="logo" /> <h2 className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-transparent bg-clip-text font-bold">App Store</h2></NavLink>
        
         </div>
-        <div className="navbar-center hidden lg:flex">
+        <div className="navbar-center hidden md:flex">
           <ul className="menu menu-horizontal px-1">
            <li>
                 <NavLink to="/home" className="font-semibold">Home</NavLink>

@@ -3,8 +3,10 @@ import React from "react";
 import { getData } from "../LocalStorage/localStorage";
 import useAppData from './../hooks/useAppData';
 import { toast } from "react-toastify";
+import downloadIcon from '../assets/icon-downloads.png'
+import ratingIcon from '../assets/icon-ratings.png'
 
-const ShowInstall = ({ data }) => {
+const ShowInstall = ({ data,onUninstall }) => {
   const{appData,loader}=useAppData()
   const {
     companyName,
@@ -19,12 +21,7 @@ const ShowInstall = ({ data }) => {
     title,
   } = data;
   const handelUninstall=()=>{
-    
-    const savedData=getData()
-    const deleteData=savedData.filter(data=>data!==id)
-    
-    localStorage.setItem("Installed",JSON.stringify(deleteData))
-    window.location.reload();
+    onUninstall(id)
     toast.success('succesfully uninstall')
   }
 
@@ -40,11 +37,12 @@ const ShowInstall = ({ data }) => {
           <div className="flex  justify-start gap-1 md:block">
             <button className="btn btn-active ">
               
-              <ArrowDownToLine />
+              <img className="h-5" src={downloadIcon} alt="" />
               {downloads}M
             </button>
             <button className="btn btn-active md:mx-4">
-              <Star />
+              <img className="h-5" src={ratingIcon} alt="" />
+             
               {ratingAvg}M
             </button>
             <button className="btn btn-active "> {size}MB</button>

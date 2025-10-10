@@ -21,6 +21,12 @@ const Installation = () => {
       <span className="loading loading-bars loading-xl"></span>
     </div>
   }
+  const handelUninstall=(id)=>{
+    const update = install.filter(data=>data.id!==id)
+    setInstall(update)
+    localStorage.setItem('Installed',JSON.stringify(update.map(item=>item.id)))
+      
+  }
 
   const handelSort=(type)=>{
     setSort(type)
@@ -67,7 +73,7 @@ const Installation = () => {
 
       <div className="my-5">
         {
-        install.map(data=><ShowInstall key={data.id} data={data}></ShowInstall>)
+        install.map(data=><ShowInstall key={data.id} data={data} onUninstall={handelUninstall}></ShowInstall>)
       }
       </div>
     </>

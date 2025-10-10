@@ -40,7 +40,7 @@ const Banner = () => {
         </div>
         <div>
           <img className="mx-auto" src={hero} alt="" />
-          <div className="px-5  w-full left-0  right-0 rounded-md  mx-auto py-10  text-white space-y-3 bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">
+          <div className="px-5  w-full left-0 B right-0 rounded-md  mx-auto py-10  text-white space-y-3 bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">
             <h2 className="lg:text-3xl md:text-xl text-[18px] font-semibold text-center ">
               Trusted by Millions, Built for You
             </h2>
