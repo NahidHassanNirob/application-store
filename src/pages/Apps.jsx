@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import useAppData from "../hooks/useAppData";
 import AllData from "./AllData";
+import AppNotFound from './../NotFound/AppNotFound';
 
 const Apps = () => {
   const { appData, loader } = useAppData();
@@ -82,9 +83,7 @@ const Apps = () => {
           searching.map((data) => <AllData key={data.id} data={data} />)
         ) : (
           <div className="col-span-full text-center text-red-500">
-            <h2 className="text-4xl font-bold font-mono mb-5 md:mb-0">
-              No App Found!
-            </h2>
+           <AppNotFound></AppNotFound>
           </div>
         )}
       </div>
